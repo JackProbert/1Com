@@ -1,0 +1,8 @@
+{
+  "name": "1Com Latest",
+  "description": "A standalone app for interpreted asynchronous communication, prioritizing clarity and intent over raw audio.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
